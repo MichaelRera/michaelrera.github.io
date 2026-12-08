@@ -72,7 +72,7 @@ paper). Genes are matched to the current FlyBase release; genes renamed or merge
 are flagged in the panel. The data come from the paper's repository,
 [SmurfsTrsc](https://github.com/MichaelRera/SmurfsTrsc), and ship inside the extension.
 
-It works alongside [ProteoCast for FlyBase]({{ '/tools/proteocast-flybase/' | relative_url }}): with both installed,
+It works alongside the [ProteoCast extension]({{ '/tools/proteocast-flybase/' | relative_url }}): with both installed,
 the two panels sit one above the other.
 
 <div class="row mt-3">
@@ -98,6 +98,13 @@ SmurfTrsc for FlyBase works in Chrome, Edge, Brave and other Chromium-based brow
 - **Firefox Add-ons:** [SmurfTrsc for FlyBase](https://addons.mozilla.org/en-US/firefox/addon/smurftrsc-for-flybase/): for Firefox 140 or later, updates automatically.
 - **Source code:** [github.com/MichaelRera/smurftrsc-flybase](https://github.com/MichaelRera/smurftrsc-flybase)
   (open source, GPL-3.0, coded with Claude Code; bug reports and suggestions welcome as GitHub issues).
+
+
+## How it was made
+
+The extension was written with Claude, Anthropic's AI model, working in Claude Code: the code, the tests, the
+store listings and this page were drafted by Claude under my direction and checked by me. The data it shows are
+those of the published study (Zane et al., 2023), unchanged.
 
 ## Privacy
 

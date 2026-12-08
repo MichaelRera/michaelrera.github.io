@@ -1,35 +1,38 @@
 ---
 layout: page
-title: ProteoCast for FlyBase
+title: ProteoCast browser extension
 permalink: /tools/proteocast-flybase/
-description: Missense-variant predictions right on FlyBase pages. A browser extension for Chrome, Chromium-based browsers and Firefox.
+description: Missense-variant predictions for fly proteins right on FlyBase, Alliance, NCBI Gene and UniProt pages. A browser extension for Chrome, Chromium-based browsers and Firefox.
 nav: false
 ---
 
 <p>
-  Reading a FlyBase page and wondering whether a mutation matters? <b>ProteoCast for FlyBase</b> adds the
-  <a href="https://proteocast.ijm.fr/">ProteoCast</a> predictions of missense-variant effects to FlyBase
-  report pages, so you can judge a <i>Drosophila melanogaster</i> amino-acid change without leaving the page
-  you are reading.
+  Reading about a fly gene and wondering whether a mutation matters? The <b>ProteoCast</b> browser extension
+  (called "ProteoCast for FlyBase" until version 0.4.1) adds the
+  <a href="https://proteocast.ijm.fr/">ProteoCast</a> predictions of missense-variant effects to FlyBase report
+  pages and to the <i>Drosophila melanogaster</i> pages of the Alliance of Genome Resources, NCBI Gene and UniProt,
+  so you can judge an amino-acid change without leaving the page you are reading.
 </p>
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
     <video class="img-fluid rounded z-depth-1" autoplay muted loop playsinline controls preload="metadata"
            poster="{{ '/assets/img/tools/proteocast-flybase/demo-poster.jpg' | relative_url }}"
-           aria-label="Demo of ProteoCast for FlyBase on the Naprt gene and Naprt[E147V] allele pages">
+           aria-label="Demo of the ProteoCast extension on the Naprt gene and Naprt[E147V] allele pages">
       <source src="{{ '/assets/video/proteocast-flybase-demo.mp4' | relative_url }}" type="video/mp4">
     </video>
   </div>
 </div>
 <div class="caption">
-  ProteoCast for FlyBase in 20 seconds: the panel on the <i>Naprt</i> gene page, selecting a stretch of the
+  The ProteoCast extension in 20 seconds: the panel on the <i>Naprt</i> gene page, selecting a stretch of the
   protein, the substitutions at one residue, classifying G202R, and the <i>Naprt</i><sup>E147V</sup> allele page.
 </div>
 
 ## What it shows
 
-On FlyBase **protein** (FBpp), **gene** (FBgn) and **allele** (FBal) pages, a panel at the top of the report gives:
+On FlyBase **protein** (FBpp), **gene** (FBgn) and **allele** (FBal) pages, and on the fly gene, allele and protein
+pages of the [Alliance of Genome Resources](https://www.alliancegenome.org/), [NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/)
+and [UniProt](https://www.uniprot.org/), a panel on the page gives:
 
 - **Mutational sensitivity along the protein.** Each residue is coloured by how many of its 19 possible
   substitutions ProteoCast predicts to be impactful, with the protein domains underneath and the positions
@@ -39,8 +42,11 @@ On FlyBase **protein** (FBpp), **gene** (FBgn) and **allele** (FBal) pages, a pa
 - **Every substitution at a glance.** In the colour-coded sequence, hovering a residue shows its 19
   substitutions coloured by predicted class.
 - **All isoforms** of a gene, from a menu.
-- **The effect of an allele.** On an allele page, the allele's amino-acid replacement is classified and
-  marked on the protein; alleles that are not missense changes get a short note.
+- **The effect of an allele.** On a FlyBase or Alliance allele page, the allele's amino-acid replacement is
+  classified and marked on the protein, numbered on the FlyBase protein sequence (when the original paper used
+  another numbering, it is shown as a note); alleles that are not missense changes get a short note.
+
+Pages about other species are left untouched.
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
@@ -76,22 +82,30 @@ For a protein that is not in FlyBase, or for any other organism, use the
 
 ## Install
 
-ProteoCast for FlyBase works in Chrome, Edge, Brave and other Chromium-based browsers, and in Firefox 140 or later.
+The ProteoCast extension works in Chrome, Edge, Brave and other Chromium-based browsers, and in Firefox 140 or later.
 
 <p><a class="btn btn-primary" href="https://chromewebstore.google.com/detail/proteocast-for-flybase/pdkdmicjkpiamojmcfgbcajcnifccokl" target="_blank" rel="noopener">Add to Chrome — Chrome Web Store</a>
    <a class="btn btn-primary" href="https://addons.mozilla.org/en-US/firefox/addon/proteocast-for-flybase/" target="_blank" rel="noopener">Add to Firefox — Firefox Add-ons</a></p>
 
-- **Chrome Web Store:** [ProteoCast for FlyBase](https://chromewebstore.google.com/detail/proteocast-for-flybase/pdkdmicjkpiamojmcfgbcajcnifccokl): one click, updates automatically.
+- **Chrome Web Store:** [ProteoCast](https://chromewebstore.google.com/detail/proteocast-for-flybase/pdkdmicjkpiamojmcfgbcajcnifccokl): one click, updates automatically.
   Edge and Brave users can install it from the same page (Edge first asks to allow extensions from other stores).
-- **Firefox Add-ons:** [ProteoCast for FlyBase](https://addons.mozilla.org/en-US/firefox/addon/proteocast-for-flybase/): for Firefox 140 or later, updates automatically.
+- **Firefox Add-ons:** [ProteoCast](https://addons.mozilla.org/en-US/firefox/addon/proteocast-for-flybase/): for Firefox 140 or later, updates automatically.
 - **Source code:** [github.com/MichaelRera/proteocast-flybase](https://github.com/MichaelRera/proteocast-flybase)
   (open source, GPL-3.0, coded with Claude Code; bug reports and suggestions welcome as GitHub issues).
 
 ## Privacy
 
-The extension reads only the FlyBase page you are on (the identifier in its address and, on allele pages, the
-amino-acid replacement). It asks FlyBase's public API and the ProteoCast server for public data identified by
-that FlyBase ID, and nothing else. No analytics, no tracking, nothing collected.
+The extension reads only the gene, allele or protein identifier of the page you are on (and, on FlyBase allele
+pages, the amino-acid replacement). It asks FlyBase's public API and the ProteoCast server for public data
+identified by a FlyBase ID; on UniProt pages it also asks UniProt which species and FlyBase gene the entry
+belongs to, and on Alliance allele pages the Alliance which change the allele carries. Nothing else: no analytics,
+no tracking, nothing collected. Full policy: [privacy policy](https://proteocast.ijm.fr/data/api/privacy.html).
+
+## How it was made
+
+The extension was written with Claude, Anthropic's AI model, working in Claude Code: the code, the tests, the
+store listings and this page were drafted by Claude under my direction and checked by me. The predictions it shows
+are those of the published ProteoCast work, unchanged.
 
 ## How to cite
 
@@ -106,4 +120,5 @@ and, for the web server:
 > Abakarova M, *et al.* ProteoCast: a web server to predict, validate, and interpret missense variant effects.
 > *Journal of Molecular Biology* (2026). [doi:10.1016/j.jmb.2026.169657](https://doi.org/10.1016/j.jmb.2026.169657)
 
-ProteoCast for FlyBase is an independent tool and is not affiliated with FlyBase.
+The ProteoCast extension is an independent tool and is not affiliated with FlyBase, the Alliance of Genome Resources,
+NCBI or UniProt.

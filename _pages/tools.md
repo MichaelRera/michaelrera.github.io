@@ -10,16 +10,17 @@ nav_order: 2
 <div class="row align-items-center mt-3 mb-4">
   <div class="col-sm-3 text-center mb-3 mb-sm-0">
     <a href="{{ '/tools/proteocast-flybase/' | relative_url }}">
-      <img src="{{ '/assets/img/tools/proteocast-flybase/icon.png' | relative_url }}" alt="ProteoCast for FlyBase icon" width="96" height="96">
+      <img src="{{ '/assets/img/tools/proteocast-flybase/icon.png' | relative_url }}" alt="ProteoCast extension icon" width="96" height="96">
     </a>
   </div>
   <div class="col-sm-9">
-    <h3 class="mb-1"><a href="{{ '/tools/proteocast-flybase/' | relative_url }}">ProteoCast for FlyBase</a></h3>
+    <h3 class="mb-1"><a href="{{ '/tools/proteocast-flybase/' | relative_url }}">ProteoCast</a></h3>
     <p class="mb-1"><i>Browser extension · 2026</i> ·
       <a href="https://chromewebstore.google.com/detail/proteocast-for-flybase/pdkdmicjkpiamojmcfgbcajcnifccokl">Chrome Web Store</a> ·
       <a href="https://addons.mozilla.org/en-US/firefox/addon/proteocast-for-flybase/">Firefox Add-ons</a> ·
       <a href="https://github.com/MichaelRera/proteocast-flybase">source code</a></p>
-    <p>ProteoCast missense-variant predictions shown directly on FlyBase protein, gene and allele pages:
+    <p>ProteoCast missense-variant predictions shown directly on fly protein, gene and allele pages of FlyBase,
+    the Alliance of Genome Resources, NCBI Gene and UniProt:
     per-residue mutational sensitivity, a one-line variant classifier, and the effect of an allele's
     amino-acid change, for the whole <i>D. melanogaster</i> proteome.</p>
   </div>
@@ -42,3 +43,5 @@ nav_order: 2
     the gene, so a change tied to the Smurf phase can be told apart from a change with age.</p>
   </div>
 </div>
+
+<p class="text-muted small">Both browser extensions were written with Claude, Anthropic's AI model, in Claude Code, under my direction and checked by me.</p>
