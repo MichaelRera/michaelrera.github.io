@@ -176,3 +176,21 @@ moved to Ubuntu 26.04 from 2026-10-19, and that image ships only the latest patc
 an exact pin such as `"3.3.5"` fails at "Setup Ruby" with "Unavailable version" (it broke the SFBVie
 deploy on 2026-11-06; fixed here pre-emptively the same day). Pushing workflow changes needs the `gh`
 token's `workflow` scope (`gh auth refresh -h github.com -s workflow`).
+
+---
+
+# Group, talks, news (updated 2026-12-28)
+
+- **Research group / Alumni** are hand-written HTML lines in `_pages/about.md` (one `<a>name</a>, role<br>` per person);
+  a person leaving moves to the top of Alumni. Year labels ("3rd year PhD student") are static text and need a yearly bump.
+- **Talks**: `_pages/talks.md`, one `<h2><li><b>…</b></li></h2>` per talk under a `<h2 class="year">` heading, newest on top.
+- **News**: `_news/announcement_<n>.md` (next free number; front matter `layout: post`, `date`, `inline: true`).
+- A new paper = entry in `papers.bib` (+ a news item if asked). Crossref finds it by author + journal:
+  `api.crossref.org/works?query.author=Rera&query.container-title=<journal>`.
+- Michaël's shorthand: "Savvy" = Savandara Besse, "Ekin" = Yağmur Ekin Ünsal, "Mael" = Maël Lemoine, "Dafni" = Dafni Hadjieconomou.
+- On desktopmr this clone has **no Jekyll gems** (`bundle exec jekyll` fails) and system Ruby lacks `bibtex`. To validate
+  the bib: `GEM_HOME=<scratchpad>/gems gem install bibtex-ruby --no-document`, then the ruby one-liner above with that `GEM_HOME`.
+  Otherwise check the result on the live site after the deploy (~3 min; `curl … | grep`).
+- ResearchGate answers 403 to curl and web search rarely finds a student's profile: ask Michaël for the URL.
+  The Google Calendar connector has no read scope (like Gmail), so talk details must come from him.
+- Site content changes: Michaël wants them committed and pushed to `master` once he has agreed to the content.
