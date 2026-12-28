@@ -24,7 +24,7 @@ social: true  # includes social icons at the bottom of the page
 
 <p><small>
 <h3> Research group </h3>
-Yağmur Ekin Ünsal, PhD student co-supervised with Maël Lemoine (Université de Bordeaux) and <a href="https://www.linkedin.com/in/dafni-hadjieconomou-954ba2220/">Dafni Hadjieconomou</a> (Inserm)<br>
+<a href = "https://www.researchgate.net/profile/Yagmur-Uensal-4">Yağmur Ekin Ünsal</a>, PhD student co-supervised with Maël Lemoine (Université de Bordeaux) and <a href="https://www.linkedin.com/in/dafni-hadjieconomou-954ba2220/">Dafni Hadjieconomou</a> (Inserm)<br>
 
 <a href="https://luce-breuil.github.io/">Luce Breuil</a>, 3rd year PhD student co-supervised with <a href="https://www.researchgate.net/profile/Sarah-Kaakai">Sarah Kaakai</a> (MCF, UP13) and <a href="https://www.researchgate.net/profile/Marie-Doumic"> Marie Doumic</a> (DR INRIA)<br>
 
